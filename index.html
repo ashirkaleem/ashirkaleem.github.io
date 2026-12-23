@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ashir Kaleem Power BI</title>
+<meta name="description" content="Eight interactive Power BI dashboards by Ashir Kaleem, each with the question it answers and what it found.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..112,400..800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#11131c);--ink:light-dark(#151a2e,#eef0f7);--soft:light-dark(#50566b,#b3b9cc);--line:light-dark(#d5d9e4,#343a4e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Archivo,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+.in{max-width:1240px;margin:auto;padding-inline:clamp(16px,5vw,56px)}
+h1,h2,h3{font-stretch:112%;font-weight:750;line-height:1.08;letter-spacing:-.015em;margin:0;text-wrap:balance}
+p{margin:0;max-width:62ch}img{display:block;max-width:100%;height:auto}a{color:inherit}
+.go{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:6px;font:650 16px Archivo,Arial,sans-serif;text-decoration:none;border:2px solid currentColor;background:none;color:inherit;cursor:pointer}
+.go.main{background:#fff;color:#151a2e;border-color:#fff}
+.go:hover{text-decoration:underline;text-underline-offset:4px}
+:focus-visible{outline:3px solid #ffc94d;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.top{background:#1a2b57;color:#fff;overflow:hidden}
+nav{display:flex;flex-wrap:wrap;gap:4px 28px;align-items:center;padding-block:16px}
+nav a{text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+nav a:hover{text-decoration:underline}nav b{margin-right:auto;font-size:19px}
+.lead{padding-block:clamp(28px,5vw,64px) clamp(28px,4vw,48px);display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:24px 64px;align-items:end}
+.lead h1{font-size:clamp(34px,5vw,56px)}
+.lead p{font-size:18px;color:#dbe3f7}
+.peak{border-radius:10px 10px 0 0;width:100%;aspect-ratio:1258/590;object-fit:cover;object-position:top}
+@media(max-width:760px){nav b{width:100%}.lead{grid-template-columns:minmax(0,1fr)}.peak{aspect-ratio:4/3;object-position:left top}}
+</style>
+<header class="top">
+ <div class="in">
+  <nav aria-label="Main"><b>Ashir Kaleem</b><a href="#work">Dashboards</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+  <div class="lead">
+   <h1>Power BI dashboards that answer the question first</h1>
+   <p>I’m Ashir Kaleem, a senior BI developer and Power BI specialist with 16 years of experience, open to full-time roles and freelance projects. These eight reports are live, so open one and explore.</p>
+  </div>
+  <img class="peak" src="img/himalaya.jpg" width="1258" height="748" alt="Himalayan expeditions dashboard: an illustrated mountain range above filters and six key figures">
+ </div>
+</header>
+
+<style>
+.job{color:#fff;padding-block:clamp(44px,6vw,88px)}
+.job .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);gap:28px clamp(28px,4vw,64px);align-items:center}
+.job h2{font-size:clamp(28px,3.4vw,40px);margin:6px 0 16px}
+.job .name{font-weight:600;font-size:17px}
+.job img{border-radius:8px;box-shadow:0 18px 40px #0005}
+.nums{display:flex;flex-wrap:wrap;gap:16px 32px;margin:24px 0 26px;padding:0;list-style:none}
+.nums b{display:block;font-size:30px;line-height:1.1;font-stretch:112%;font-variant-numeric:tabular-nums}
+.nums span{font-size:15px}
+.acts{display:flex;flex-wrap:wrap;gap:12px}
+.note{font-size:15px;margin-top:18px}
+.live{grid-column:1/-1}.live iframe{width:100%;height:min(82vh,860px);border:0;border-radius:8px;background:#fff;display:block}
+@media(max-width:860px){.job .in{grid-template-columns:minmax(0,1fr)}.job figure{order:-1}}
+figure{margin:0}
+.brief{grid-column:1/-1;border-block:1px solid #ffffff4d}
+.brief summary{cursor:pointer;list-style:none;display:flex;align-items:center;min-height:56px;font-weight:650;font-size:18px}
+.brief summary::-webkit-details-marker{display:none}
+.brief summary::after{content:"+";margin-left:auto;font-size:28px;font-weight:500;line-height:1}
+.brief[open] summary::after{content:"\2212"}.brief summary:hover{text-decoration:underline;text-underline-offset:4px}
+.job .which{display:none}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:26px 48px;padding:10px 0 32px}
+.cols h3{font-size:18px;margin-bottom:6px}.cols p,.cols li{font-size:16px}
+.cols ul{margin:0;padding-left:18px}.cols li+li{margin-top:6px}
+.briefs{margin-top:44px}.briefs .brief{border:0;border-top:1px solid var(--line)}.briefs .brief:last-child{border-bottom:1px solid var(--line)}
+</style>
+<main id="work">
+<section class="job" style="background:#2b437f"><div class="in">
+ <div><p class="name">Himalayan Expeditions</p>
+ <h2>Four in ten people who join a climb reach the top</h2>
+ <p>A century of expedition records, told as a climb from base camp to the summit. It shows how many people get through each stage, why expeditions end, and how 414 peaks compare. After success, bad weather is the most common ending.</p>
+ <ul class="nums"><li><b>11,343</b><span>expeditions, 1905 to 2024</span></li><li><b>56%</b><span>of expeditions succeed</span></li><li><b>36,723</b><span>summits</span></li></ul>
+ <div class="acts"><a class="go main" target="_blank" rel="noopener" href="https://app.powerbi.com/view?r=eyJrIjoiMTdkOWIyMzAtNDBlNi00ODc5LWIxZTItMWFiMDIyYWU4NjU1IiwidCI6ImRmODY3OWNkLWE4MGUtNDVkOC05OWFjLWM4M2VkN2ZmOTVhMCJ9">Open the live dashboard</a></div></div>
+ <figure><img src="img/climb.jpg" width="996" height="376" alt="Mountain diagram: 88,631 people joined, 82,504 climbed above base camp, 50,825 made a summit bid and 36,723 reached the summit, beside a bar chart of how expeditions ended"></figure>
+ <details class="brief" id="brief-himalaya"><summary>Project brief<span class="which">: Himalayan Expeditions</span></summary><div class="cols">
+  <div><h3>Goal</h3><p>The Himalayan Database is rich but hard to read: four files, 161 columns and decades of coded notes. The report puts who climbs, when teams succeed, why they turn back and what it costs on one scrolling page.</p></div>
+  <div><h3>Designed for</h3><p>Climbers comparing peaks and seasons, journalists, researchers and anyone curious about the history.</p></div>
+  <div><h3>Data</h3><p>The Himalayan Database, 1905 to 2024: 480 peaks, 11,425 expeditions and 89,000 people. Profiling found split rows, wrong years and repeated IDs, all repaired in Power Query.</p></div>
+  <div><h3>Approach</h3><p>Five linked tables and 68 DAX measures. Rates are compared with the all-time average, and small samples turn grey. The mountain drawing is a live chart written by a measure.</p></div>
+  <div><h3>More findings</h3><ul><li>Success rose from 35% of expeditions in the 1950s to 71% in the 2020s.</li><li>Bad weather, snow, ice and rockfall ended half of all failed expeditions.</li><li>On peaks of 8,000 m and above, 81% of people using oxygen reached the summit, against 20% without. That is a link, not a proven cause.</li></ul></div>
+  <div><h3>Limits</h3><p>2024 covers only spring and summer, and there are just 66 expeditions before 1950.</p></div>
+ </div></details>
+</div></section>
+
+<section class="job" style="background:#74301f"><div class="in">
+ <div><p class="name">Maven Fuzzy Factory</p>
+ <h2>Mobile brings 31% of visits but only 14% of orders</h2>
+ <p>Three years of visits, orders and refunds for an online teddy bear shop. Pages follow the customer from traffic source to refund, and the headline insights are rewritten each time a filter changes.</p>
+ <ul class="nums"><li><b>$1.94M</b><span>revenue</span></li><li><b>472,871</b><span>visits analysed</span></li><li><b>2.8×</b><span>the orders per visit on desktop, against mobile</span></li></ul>
+ <div class="acts"><a class="go main" target="_blank" rel="noopener" href="https://app.powerbi.com/view?r=eyJrIjoiN2YzYTQ3NGEtOTE4NC00YTliLWFmMTEtOGFmYzVkNTVhZTZjIiwidCI6ImRmODY3OWNkLWE4MGUtNDVkOC05OWFjLWM4M2VkN2ZmOTVhMCJ9">Open the live dashboard</a></div></div>
+ <figure><img src="img/fuzzy.jpg" width="1258" height="748" loading="lazy" alt="Maven Fuzzy Factory overview with revenue, orders, visits, conversion and revenue by bear"></figure>
+ <details class="brief" id="brief-fuzzy"><summary>Project brief<span class="which">: Maven Fuzzy Factory</span></summary><div class="cols">
+  <div><h3>Goal</h3><p>A young shop can see that sales are rising without knowing why, or what holds them back. The report joins ads, page steps, orders and refunds to show where growth comes from and where visitors drop out.</p></div>
+  <div><h3>Designed for</h3><p>The shop owner, the marketing lead and the product lead.</p></div>
+  <div><h3>Data</h3><p>The Toy Store E-Commerce Database from Maven Analytics, a fictional shop, March 2012 to March 2015. It holds 1.7 million rows.</p></div>
+  <div><h3>Approach</h3><p>Four levels of detail, from visit to refund, and 177 DAX measures. Channels are worked out from raw campaign tags. The guided tour is a seven-stop quiz that follows a parcel.</p></div>
+  <div><h3>More findings</h3><ul><li>Revenue grew 149% in the last twelve months while visits grew 87%. The rest came from better conversion and larger orders.</li><li>45% of visitors leave after the first page.</li><li>If phone visits had converted halfway to the desktop rate, orders in the last year would have been about 13% higher.</li></ul></div>
+  <div><h3>Limits</h3><p>Ad costs are not in the data, so it shows which channels sell but not which ones pay for themselves.</p></div>
+ </div></details>
+</div></section>
+
+<section class="job" style="background:#18253f"><div class="in">
+ <div><p class="name">Customer Churn Intelligence</p>
+ <h2>376 customers at high risk of leaving hold $38M</h2>
+ <p>A retail bank loses one customer in five. A transparent risk score ranks those who remain and gives each one a suggested action. The report also tests the score: 70.5% of customers in the high tier churned, against 7.1% in the low tier.</p>
+ <ul class="nums"><li><b>10,000</b><span>customers</span></li><li><b>20.4%</b><span>churn rate</span></li><li><b>32.4%</b><span>churn in Germany, about twice France or Spain</span></li></ul>
+ <div class="acts"><a class="go main" target="_blank" rel="noopener" href="https://app.powerbi.com/view?r=eyJrIjoiNDlkMjlmZDMtYWViYi00YmZhLTk1NDktODM2MzU2NWJjMWY0IiwidCI6ImRmODY3OWNkLWE4MGUtNDVkOC05OWFjLWM4M2VkN2ZmOTVhMCJ9">Open the live dashboard</a></div></div>
+ <figure><img src="img/churn.jpg" width="1258" height="748" loading="lazy" alt="Churn overview with churn rate by market and by age group"></figure>
+ <details class="brief" id="brief-churn"><summary>Project brief<span class="which">: Customer Churn Intelligence</span></summary><div class="cols">
+  <div><h3>Goal</h3><p>Show a retail bank who is leaving, what goes with it and how much balance is at stake, then turn that into a list of customers to contact.</p></div>
+  <div><h3>Designed for</h3><p>Retail banking leaders and the retention team.</p></div>
+  <div><h3>Data</h3><p>One file of 10,000 customers in Germany, France and Spain.</p></div>
+  <div><h3>Approach</h3><p>Six pages, from an executive overview to a retention watchlist. A 0 to 11 risk score sorts retained customers into tiers, and each one gets a suggested action.</p></div>
+  <div><h3>More findings</h3><ul><li>Germany has a quarter of the customers but just over half of the balance lost.</li><li>Churn peaks at 56% among customers aged 50 to 59.</li><li>Inactive members leave at 26.9%, against 14.3% for active ones.</li></ul></div>
+  <div><h3>Limits</h3><p>The high-risk tier holds 44% of the customers who churned, so the medium tier needs watching too.</p></div>
+ </div></details>
+</div></section>
+
+<section class="job" style="background:#5d3a8a"><div class="in">
+ <div><p class="name">What Makes a Great Book?</p>
+ <h2>Change the rules, and nine of the ten best books can change</h2>
+ <p>Readers decide what “great” means by turning dials for rating, reach, reviews and pace. Books move closer to the reading lamp as they fit better. A stress test then shows how fragile any top ten is: one pick survives all eight tests.</p>
+ <ul class="nums"><li><b>13,525</b><span>Goodreads books</span></li><li><b>4.49</b><span>average rating of the picks, against 3.92 overall</span></li></ul>
+ <div class="acts"><a class="go main" target="_blank" rel="noopener" href="https://app.powerbi.com/view?r=eyJrIjoiNWM0MTMzZTQtODZhOS00OTUzLTkyMjUtMTBlZTc2MGQwOGMxIiwidCI6ImRmODY3OWNkLWE4MGUtNDVkOC05OWFjLWM4M2VkN2ZmOTVhMCJ9">Open the live dashboard</a></div></div>
+ <figure><img src="img/books.jpg" width="1258" height="748" loading="lazy" alt="Book shortlist with scoring dials and a radial chart of books around a reading lamp"></figure>
+ <details class="brief" id="brief-books"><summary>Project brief<span class="which">: What Makes a Great Book?</span></summary><div class="cols">
+  <div><h3>Goal</h3><p>Most rankings decide for you what “best” means. This report hands that choice to the reader, then tests how far the answer depends on the rules.</p></div>
+  <div><h3>Designed for</h3><p>Readers looking for their next book, and librarians, booksellers and book clubs.</p></div>
+  <div><h3>Data</h3><p>Goodreads Book Reviews from Maven Analytics, collected by the University of California San Diego: 13,525 books and 1.14 million written reviews, up to October 2017.</p></div>
+  <div><h3>Approach</h3><p>Six linked tables plus unlinked dial tables, with 144 DAX measures. Each dial compares a book with all others, and the weighted score re-ranks every book live. Ratings were recalculated from star counts because the source rounds them.</p></div>
+  <div><h3>More findings</h3><ul><li>On average, 7.6 of the ten picks stay when one rule changes.</li><li>Books of 600 pages or more average 4.12 stars, against 3.92 for all books.</li><li>People who write reviews are stricter, by 0.23 stars on average.</li></ul></div>
+  <div><h3>Limits</h3><p>Links are not causes, and each book counts under one genre. The idea of reader-set rules comes from The Gravity Well by missmansuyadav, a Fabric Community contest entry; the design and formulas here are new.</p></div>
+ </div></details>
+</div></section>
+
+<section class="job" style="background:#3a4bbd"><div class="in">
+ <div><p class="name">CRM Sales Intelligence</p>
+ <h2>Win rates jump to about 80% in the last month of each quarter</h2>
+ <p>Revenue landed on its $10M planning target, but the pattern beneath it is uneven: quarter-end months win 78% to 83% of closed deals, and the others 49% to 57%. The report traces that by manager, agent, product and account.</p>
+ <ul class="nums"><li><b>$10.0M</b><span>revenue won</span></li><li><b>63%</b><span>win rate</span></li><li><b>87%</b><span>of deals in Engaging are over 120 days old</span></li></ul>
+ <div class="acts"><a class="go main" target="_blank" rel="noopener" href="https://app.powerbi.com/view?r=eyJrIjoiODgxZDJlMTUtN2MyZS00MDE2LTlkODItNjE5NjlkOTVlZjFjIiwidCI6ImRmODY3OWNkLWE4MGUtNDVkOC05OWFjLWM4M2VkN2ZmOTVhMCJ9">Open the live dashboard</a></div></div>
+ <figure><img src="img/crm.jpg" width="1258" height="748" loading="lazy" alt="CRM overview with six headline results and monthly revenue and win rate charts"></figure>
+ <details class="brief" id="brief-crm"><summary>Project brief<span class="which">: CRM Sales Intelligence</span></summary><div class="cols">
+  <div><h3>Goal</h3><p>Give sales leaders one place to check revenue, win rate, deal value and sales cycle against target, and see which managers, agents, products and accounts are behind them.</p></div>
+  <div><h3>Designed for</h3><p>Sales leaders, regional managers and account teams.</p></div>
+  <div><h3>Data</h3><p>Four CSV files covering accounts, products, sales teams and the sales pipeline. Deals close between March and December 2017.</p></div>
+  <div><h3>Approach</h3><p>Pages for pipeline, sales team, products and accounts, with a drill-through page for detail. Colour always means the same thing: green on target, amber close, red below.</p></div>
+  <div><h3>More findings</h3><ul><li>42% of closed deals are decided within 14 days, but the average cycle is 52 days.</li><li>The top agent brought in 11.5% of all revenue won.</li><li>Three products, GTX Pro, GTX Plus Pro and MG Advanced, make up 84% of revenue won.</li></ul></div>
+  <div><h3>Limits</h3><p>Targets are planning assumptions. Open deals are a snapshot at 31 December 2017.</p></div>
+ </div></details>
+</div></section>
+
+<style>
+.more{padding-block:clamp(48px,6vw,88px)}
+.more h2,.how h2{font-size:clamp(28px,3.4vw,40px);margin-bottom:32px}
+.trio{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:40px 32px}
+.trio article{display:flex;flex-direction:column}
+.trio img{border:1px solid var(--line);border-radius:8px}
+.trio h3{font-size:22px;margin:4px 0 10px}.trio .name{margin-top:18px;font-weight:600;color:var(--soft)}
+.trio .acts{margin-top:auto;padding-top:20px}
+</style>
+<section class="more"><div class="in">
+ <h2>More dashboards</h2>
+ <div class="trio">
+ <article><img src="img/mta.jpg" width="1258" height="748" loading="lazy" alt="MTA ridership overview with recovery trend by service">
+  <p class="name">MTA Ridership</p><h3>New York transit is back to 68% of its pre-pandemic level</h3>
+  <p>Commuter rail leads, with the LIRR at 81%. Buses sit at 59% and are slipping. Figures cover January to October 2024.</p>
+  <div class="acts"><a class="go" target="_blank" rel="noopener" href="https://app.powerbi.com/view?r=eyJrIjoiODEzYWU5MTItNjZjNi00MGExLTk4MzktOTJlZmY0MjhkZmE4IiwidCI6ImRmODY3OWNkLWE4MGUtNDVkOC05OWFjLWM4M2VkN2ZmOTVhMCJ9">Open the live dashboard</a><a class="go" href="#brief-mta">Read the brief</a></div></article>
+ <article><img src="img/hospital.jpg" width="1258" height="748" loading="lazy" alt="Hospital overview with encounters, claim cost, coverage and readmission rate">
+  <p class="name">Hospital Monitoring</p><h3>Payers cover only 31% of $101.5M in claims</h3>
+  <p>Activity, cost and readmissions across 27,891 encounters. Built on synthetic patient records, so it doesn’t describe a real hospital’s results.</p>
+  <div class="acts"><a class="go" target="_blank" rel="noopener" href="https://app.powerbi.com/view?r=eyJrIjoiODg2ZDllNGQtZjk5OC00N2NlLTgwOWUtYTQ1NTFmMjFmMmE2IiwidCI6ImRmODY3OWNkLWE4MGUtNDVkOC05OWFjLWM4M2VkN2ZmOTVhMCJ9">Open the live dashboard</a><a class="go" href="#brief-hospital">Read the brief</a></div></article>
+ <article><img src="img/airbnb.jpg" width="1258" height="748" loading="lazy" alt="Airbnb listings overview for Austin with room types, price bands and ZIP codes">
+  <p class="name">Airbnb Listings, Austin</p><h3>Listings in ZIP code 78701 cost 55% more than the city median</h3>
+  <p>Location, pricing, hosts and availability for 13,808 listings, where the median night costs $145. Source: Inside Airbnb.</p>
+  <div class="acts"><a class="go" target="_blank" rel="noopener" href="https://app.powerbi.com/view?r=eyJrIjoiYmVmMzJiODItNGNkOS00OWM3LWJiNjUtNTFmZmQ3ZWI2YTI4IiwidCI6ImRmODY3OWNkLWE4MGUtNDVkOC05OWFjLWM4M2VkN2ZmOTVhMCJ9">Open the live dashboard</a><a class="go" href="#brief-airbnb">Read the brief</a></div></article>
+ </div>
+ <div class="briefs">
+ <details class="brief" id="brief-mta"><summary>Project brief<span class="which">: MTA Ridership</span></summary><div class="cols">
+  <div><h3>Goal</h3><p>The MTA publishes a daily figure for each service. The report turns that into an answer: how far has each one recovered since the pandemic, and where is it still falling short?</p></div>
+  <div><h3>Designed for</h3><p>Transport planning and performance teams.</p></div>
+  <div><h3>Data</h3><p>MTA Daily Ridership Data, published as open data: 1,706 days from March 2020 to October 2024.</p></div>
+  <div><h3>Approach</h3><p>A star schema with 100 DAX measures. The source gives only rounded percentages, so the 2019 level was rebuilt in Power Query. It matches every published daily figure to within one percentage point.</p></div>
+  <div><h3>More findings</h3><ul><li>Transit recovery slowed: 48% in 2021, 61% in 2022, 67% in 2023 and 68% in 2024.</li><li>Weekends and holidays reached 75%, against 66% on weekdays.</li><li>Bridge and tunnel traffic is at 101% and scheduled Access-A-Ride trips are at 120%.</li></ul></div>
+  <div><h3>Limits</h3><p>Targets are proposals for this project, not official MTA targets. Figures are estimates.</p></div>
+ </div></details>
+ <details class="brief" id="brief-hospital"><summary>Project brief<span class="which">: Hospital Monitoring</span></summary><div class="cols">
+  <div><h3>Goal</h3><p>Give a hospital management team one place to follow patient activity, cost, payer coverage and care quality.</p></div>
+  <div><h3>Designed for</h3><p>Operations, finance and quality teams.</p></div>
+  <div><h3>Data</h3><p>Five files of synthetic records generated by Synthea, January 2011 to February 2022: 974 patients, 27,891 encounters and 47,701 procedures. No real patients are involved.</p></div>
+  <div><h3>Approach</h3><p>A star schema with 72 DAX measures. Readmission flags, visit-length bands and age groups are prepared in Power Query.</p></div>
+  <div><h3>More findings</h3><ul><li>Payers cover $31.1M of $101.5M in claims, leaving $70.4M with patients.</li><li>32% of encounters have no insurance.</li><li>The average inpatient stay is 37 hours, within the 108-hour target.</li></ul></div>
+  <div><h3>Limits</h3><p>The 49% readmission rate is a feature of the synthetic data and far above real-world rates. Targets are illustrative.</p></div>
+ </div></details>
+ <details class="brief" id="brief-airbnb"><summary>Project brief<span class="which">: Airbnb Listings, Austin</span></summary><div class="cols">
+  <div><h3>Goal</h3><p>Turn a flat file of listings into a report that someone can open for the first time and use without training.</p></div>
+  <div><h3>Designed for</h3><p>Market and pricing analysts, host operations teams and city stakeholders.</p></div>
+  <div><h3>Data</h3><p>A public Inside Airbnb extract for Austin, Texas: 13,808 listings in 44 ZIP codes, to 15 December 2022.</p></div>
+  <div><h3>Approach</h3><p>One listings table with 14 calculated columns and 113 DAX measures. A star schema would have added dimensions with nothing extra in them. Prices of $0 or above $5,000 are flagged as outliers.</p></div>
+  <div><h3>More findings</h3><ul><li>The median night costs $145 but the average is $279, pulled up by a long tail.</li><li>Hosts with more than one listing hold 51.5% of the market.</li><li>25.7% of listings have no available nights in the next year.</li></ul></div>
+  <div><h3>Limits</h3><p>Revenue and occupancy are modelled from review counts, not reported. The data is a single snapshot, so it shows no trends.</p></div>
+ </div></details>
+ </div>
+</div></section>
+</main>
+
+<style>
+.exp{border-top:1px solid var(--line);padding-block:clamp(48px,6vw,88px)}
+.exp h2,.cred h2{font-size:clamp(28px,3.4vw,40px);margin-bottom:28px}
+.exp ul{list-style:none;margin:0;padding:0;border-top:3px solid var(--ink)}
+.exp li{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:6px 40px;padding-block:18px;border-bottom:1px solid var(--line)}
+.exp h3{font-size:21px;margin-bottom:3px}.exp span{color:var(--soft)}.exp .also{margin-top:26px;max-width:75ch}
+.cred{background:#2b437f;color:#fff;padding-block:clamp(48px,6vw,88px)}
+.cred .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px clamp(32px,5vw,80px)}
+.cred ul{list-style:none;margin:0;padding:0}.cred li{padding-block:12px;border-bottom:1px solid #ffffff40}
+.cred li b{display:block;font-size:18px}
+@media(max-width:760px){.exp li,.cred .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="exp" id="experience"><div class="in">
+ <h2>Where I’ve worked</h2>
+ <ul>
+ <li><div><h3>Cencora – Innomar Strategies</h3><span>Pharmaceutical</span></div><p>Marketing campaign dashboards covering opens, clicks and audience segments, on a star schema with row-level security.</p></li>
+ <li><div><h3>Canadian Western Bank</h3><span>Banking</span></div><p>Anti-money laundering monitoring and compliance dashboards, plus reporting on data quality.</p></li>
+ <li><div><h3>Department of National Defence</h3><span>Federal government</span></div><p>A dashboard for overseeing capital projects above $10 million, covering budget, scope, staffing and milestones.</p></li>
+ <li><div><h3>Resource Recovery Alliance (CSSA)</h3><span>Environmental services</span></div><p>The “Sticker Shock” report, which showed stewards how their fees are made up, and executive KPI dashboards.</p></li>
+ <li><div><h3>Sun Life Financial</h3><span>Insurance</span></div><p>KPI dashboards and enterprise reporting for senior executives.</p></li>
+ <li><div><h3>Hydro One</h3><span>Utilities</span></div><p>The company’s first health and safety dashboard, and an executive dashboard for the CEO.</p></li>
+ <li><div><h3>Tim Hortons</h3><span>Food service</span></div><p>More than 50 legacy Hyperion reports moved to SAP BusinessObjects, and a sales dashboard for leadership.</p></li>
+ <li><div><h3>Apotex</h3><span>Pharmaceutical</span></div><p>Thirteen dashboards on sales, profit and loss, and regional performance.</p></li>
+ <li><div><h3>Bank of Montreal (BMO)</h3><span>Capital markets</span></div><p>Foreign exchange and trading desk reports moved from Cognos to BusinessObjects.</p></li>
+ </ul>
+ <p class="also">Also: NexJ Systems, BroadStreet Data, Labatt Breweries, Sanofi Pasteur and Unilever.</p>
+</div></section>
+<section class="cred" id="skills"><div class="in">
+ <div><h2>Certifications</h2><ul>
+ <li><b>Fabric Data Engineer Associate</b>Microsoft, DP-700</li>
+ <li><b>Power BI Data Analyst Associate</b>Microsoft, PL-300</li>
+ <li><b>Azure Fundamentals</b>Microsoft, AZ-900</li>
+ <li><b>Project Management Professional</b>PMP</li>
+ <li><b>BusinessObjects Web Intelligence</b>SAP</li></ul></div>
+ <div><h2>Skills</h2><ul>
+ <li><b>Power BI</b>DAX, Power Query (M), Report Builder, row-level security</li>
+ <li><b>Data modelling</b>Star and snowflake schemas, data marts, performance tuning</li>
+ <li><b>Data platforms</b>Microsoft Fabric, SQL Server, PostgreSQL, Oracle, SAP HANA, SAP BW</li>
+ <li><b>ETL</b>SSIS, SAP Data Services, data quality checks</li>
+ <li><b>Other BI tools</b>SAP BusinessObjects, Tableau, SSRS, Charticulator</li></ul></div>
+</div></section>
+
+<style>
+.how{padding-block:clamp(48px,6vw,88px)}
+.how dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:28px 40px;margin:0}
+.how dt{font-weight:700;font-size:20px;margin-bottom:6px}.how dd{margin:0;color:var(--soft)}
+footer{background:#1a2b57;color:#fff;padding-block:clamp(44px,6vw,80px)}
+footer h2{font-size:clamp(28px,3.4vw,40px);margin-bottom:14px}footer .acts{margin-top:24px}
+</style>
+<section class="how" id="approach"><div class="in">
+ <h2>What every report includes</h2>
+ <dl>
+ <div><dt>A guided tour</dt><dd>One button walks a first-time reader through the page.</dd></div>
+ <div><dt>A help page</dt><dd>Definitions sit inside the report, not in a separate document.</dd></div>
+ <div><dt>Numbers in context</dt><dd>Key figures carry a target, a comparison or a plain description.</dd></div>
+ <div><dt>Drill-through</dt><dd>Right-click a customer, peak or ZIP code to open its own detail page.</dd></div>
+ </dl>
+</div></section>
+<footer id="contact"><div class="in">
+ <h2>Hiring, or need a dashboard built?</h2>
+ <p>I’m open to full-time Power BI roles and to freelance projects, from a single report to a full set. Based in Ontario, Canada.</p>
+ <div class="acts"><a class="go main" href="mailto:ashir.kaleem@gmail.com">ashir.kaleem@gmail.com</a><a class="go" href="https://www.behance.net/ashir" target="_blank" rel="noopener">Behance</a><a class="go" href="https://github.com/ashirkaleem" target="_blank" rel="noopener">GitHub</a></div>
+</div></footer>
+<script>
+{
+  // "Read the brief" buttons open the matching brief further down.
+  const show = () => {
+    const d = document.getElementById(location.hash.slice(1));
+    if (d && d.matches('details')) { d.open = true; d.scrollIntoView(); }
+  };
+  addEventListener('hashchange', show); show();
+  for (const a of document.querySelectorAll('a[href^="#brief-"]'))
+    a.addEventListener('click', () => { document.querySelector(a.getAttribute('href')).open = true; });
+
+  // On a normal website each featured report can also run inside the page.
+  // Some previews show this page in a frame that blocks embeds, so skip it there.
+  if (window.top === window) {
+    for (const job of document.querySelectorAll('.job')) {
+      const link = job.querySelector('.go.main');
+      const b = document.createElement('button');
+      b.className = 'go'; b.type = 'button'; b.textContent = 'Explore it here';
+      b.setAttribute('aria-expanded', 'false');
+      b.onclick = () => {
+        const open = job.querySelector('.live');
+        if (open) open.remove();
+        else {
+          const d = document.createElement('div'); d.className = 'live';
+          const f = document.createElement('iframe');
+          f.src = link.href; f.allowFullscreen = true;
+          f.title = job.querySelector('.name').textContent + ' live dashboard';
+          d.append(f); job.querySelector('.in').append(d);
+          d.scrollIntoView({ block: 'center' });
+        }
+        b.setAttribute('aria-expanded', String(!open));
+        b.textContent = open ? 'Explore it here' : 'Close the dashboard';
+      };
+      link.after(b);
+    }
+  }
+}
+</script>
+</body>
+</html>
